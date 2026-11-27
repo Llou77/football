@@ -1,5 +1,57 @@
 [
   {
+    "id": "2026-11-27_PD_Levante_Santander",
+    "date": "2026-11-27",
+    "league": "PD",
+    "leagueName": "La Liga",
+    "savedAt": "2026-11-27T15:46:05.255877+00:00",
+    "home": "Levante",
+    "away": "Santander",
+    "predH": 7.97,
+    "predA": 4.17,
+    "predT": 12.14,
+    "probs": {
+      "6.5": 95.8,
+      "7.5": 91.6,
+      "8.5": 85.4,
+      "9.5": 77.0,
+      "10.5": 66.7,
+      "11.5": 55.4,
+      "12.5": 44.0
+    },
+    "actualH": null,
+    "actualA": null,
+    "actualT": null,
+    "error": null,
+    "matchId": 564765
+  },
+  {
+    "id": "2026-11-27_FL1_Brest_ParisFC",
+    "date": "2026-11-27",
+    "league": "FL1",
+    "leagueName": "Ligue 1",
+    "savedAt": "2026-11-27T15:46:04.642094+00:00",
+    "home": "Brest",
+    "away": "Paris FC",
+    "predH": 3.96,
+    "predA": 4.87,
+    "predT": 8.83,
+    "probs": {
+      "6.5": 77.7,
+      "7.5": 65.6,
+      "8.5": 52.2,
+      "9.5": 39.0,
+      "10.5": 27.4,
+      "11.5": 18.1,
+      "12.5": 11.2
+    },
+    "actualH": null,
+    "actualA": null,
+    "actualT": null,
+    "error": null,
+    "matchId": 559616
+  },
+  {
     "id": "2026-11-23_SA_Monza_Fiorentina",
     "date": "2026-11-23",
     "league": "SA",
