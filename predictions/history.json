@@ -1,5 +1,31 @@
 [
   {
+    "id": "2026-12-03_PL_Tottenham_Fulham",
+    "date": "2026-12-03",
+    "league": "PL",
+    "leagueName": "Premier League",
+    "savedAt": "2026-12-03T05:50:04.821893+00:00",
+    "home": "Tottenham",
+    "away": "Fulham",
+    "predH": 8.09,
+    "predA": 4.73,
+    "predT": 12.82,
+    "probs": {
+      "6.5": 97.1,
+      "7.5": 94.1,
+      "8.5": 89.2,
+      "9.5": 82.2,
+      "10.5": 73.3,
+      "11.5": 62.8,
+      "12.5": 51.7
+    },
+    "actualH": null,
+    "actualA": null,
+    "actualT": null,
+    "error": null,
+    "matchId": 560662
+  },
+  {
     "id": "2026-12-02_PL_Newcastle_ManUnited",
     "date": "2026-12-02",
     "league": "PL",
