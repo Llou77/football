@@ -1,5 +1,31 @@
 [
   {
+    "id": "2026-12-04_SA_Bologna_Roma",
+    "date": "2026-12-04",
+    "league": "SA",
+    "leagueName": "Serie A",
+    "savedAt": "2026-12-04T06:31:24.538053+00:00",
+    "home": "Bologna",
+    "away": "Roma",
+    "predH": 3.64,
+    "predA": 5.99,
+    "predT": 9.63,
+    "probs": {
+      "6.5": 84.5,
+      "7.5": 74.5,
+      "8.5": 62.4,
+      "9.5": 49.5,
+      "10.5": 37.1,
+      "11.5": 26.2,
+      "12.5": 17.5
+    },
+    "actualH": null,
+    "actualA": null,
+    "actualT": null,
+    "error": null,
+    "matchId": 558502
+  },
+  {
     "id": "2026-12-03_PL_Tottenham_Fulham",
     "date": "2026-12-03",
     "league": "PL",
