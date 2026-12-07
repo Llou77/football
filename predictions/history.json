@@ -1,5 +1,31 @@
 [
   {
+    "id": "2026-12-07_SA_Fiorentina_Cagliari",
+    "date": "2026-12-07",
+    "league": "SA",
+    "leagueName": "Serie A",
+    "savedAt": "2026-12-07T17:47:46.717227+00:00",
+    "home": "Fiorentina",
+    "away": "Cagliari",
+    "predH": 6.39,
+    "predA": 4.38,
+    "predT": 10.77,
+    "probs": {
+      "6.5": 91.1,
+      "7.5": 84.1,
+      "8.5": 74.7,
+      "9.5": 63.4,
+      "10.5": 51.2,
+      "11.5": 39.3,
+      "12.5": 28.6
+    },
+    "actualH": null,
+    "actualA": null,
+    "actualT": null,
+    "error": null,
+    "matchId": 558503
+  },
+  {
     "id": "2026-12-06_SA_Milan_Parma",
     "date": "2026-12-06",
     "league": "SA",
