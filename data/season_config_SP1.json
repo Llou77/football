@@ -6,30 +6,30 @@
       "label": "2026/2027",
       "code": "2627",
       "file": "data/SP1_2627.csv",
-      "matches": 141,
-      "weight": 0.2919
+      "matches": 151,
+      "weight": 0.3063
     },
     {
       "label": "2025/2026",
       "code": "2526",
       "file": "data/SP1_2526.csv",
       "matches": 380,
-      "weight": 0.472
+      "weight": 0.4625
     },
     {
       "label": "2024/2025",
       "code": "2425",
       "file": "data/SP1_2425.csv",
       "matches": 380,
-      "weight": 0.236
+      "weight": 0.2312
     }
   ],
   "weights": {
-    "2026/2027": 0.2919,
-    "2025/2026": 0.472,
-    "2024/2025": 0.236
+    "2026/2027": 0.3063,
+    "2025/2026": 0.4625,
+    "2024/2025": 0.2312
   },
   "current": "2026/2027",
-  "updatedAt": "2026-12-04T13:59:02.631069+00:00",
+  "updatedAt": "2026-12-08T16:22:42.636473+00:00",
   "weightingMethod": "match_count_x_time_factor (1.0/0.6/0.3)"
 }
