@@ -1,5 +1,57 @@
 [
   {
+    "id": "2026-12-12_FL1_LeHavre_LeMans",
+    "date": "2026-12-12",
+    "league": "FL1",
+    "leagueName": "Ligue 1",
+    "savedAt": "2026-12-12T21:12:22.464235+00:00",
+    "home": "Le Havre",
+    "away": "Le Mans",
+    "predH": 5.41,
+    "predA": 2.72,
+    "predT": 8.13,
+    "probs": {
+      "6.5": 70.2,
+      "7.5": 56.5,
+      "8.5": 42.6,
+      "9.5": 30.0,
+      "10.5": 19.7,
+      "11.5": 12.2,
+      "12.5": 7.0
+    },
+    "actualH": null,
+    "actualA": null,
+    "actualT": null,
+    "error": null,
+    "matchId": 559599
+  },
+  {
+    "id": "2026-12-12_FL1_Brest_Troyes",
+    "date": "2026-12-12",
+    "league": "FL1",
+    "leagueName": "Ligue 1",
+    "savedAt": "2026-12-12T21:12:22.441876+00:00",
+    "home": "Brest",
+    "away": "Troyes",
+    "predH": 3.2,
+    "predA": 5.36,
+    "predT": 8.56,
+    "probs": {
+      "6.5": 75.0,
+      "7.5": 62.2,
+      "8.5": 48.5,
+      "9.5": 35.5,
+      "10.5": 24.3,
+      "11.5": 15.7,
+      "12.5": 9.5
+    },
+    "actualH": null,
+    "actualA": null,
+    "actualT": null,
+    "error": null,
+    "matchId": 559598
+  },
+  {
     "id": "2026-12-11_SA_Udinese_Frosinone",
     "date": "2026-12-11",
     "league": "SA",
