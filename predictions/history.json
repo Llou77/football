@@ -1,5 +1,57 @@
 [
   {
+    "id": "2026-12-18_SA_Lecce_Inter",
+    "date": "2026-12-18",
+    "league": "SA",
+    "leagueName": "Serie A",
+    "savedAt": "2026-12-18T11:43:47.783707+00:00",
+    "home": "Lecce",
+    "away": "Inter",
+    "predH": 5.06,
+    "predA": 4.24,
+    "predT": 9.3,
+    "probs": {
+      "6.5": 81.9,
+      "7.5": 71.0,
+      "8.5": 58.3,
+      "9.5": 45.2,
+      "10.5": 33.0,
+      "11.5": 22.7,
+      "12.5": 14.7
+    },
+    "actualH": null,
+    "actualA": null,
+    "actualT": null,
+    "error": null,
+    "matchId": 558486
+  },
+  {
+    "id": "2026-12-18_SA_Frosinone_Lazio",
+    "date": "2026-12-18",
+    "league": "SA",
+    "leagueName": "Serie A",
+    "savedAt": "2026-12-18T11:43:47.761505+00:00",
+    "home": "Frosinone",
+    "away": "Lazio",
+    "predH": 6.25,
+    "predA": 6.53,
+    "predT": 12.78,
+    "probs": {
+      "6.5": 97.1,
+      "7.5": 93.9,
+      "8.5": 89.0,
+      "9.5": 81.9,
+      "10.5": 72.9,
+      "11.5": 62.4,
+      "12.5": 51.3
+    },
+    "actualH": null,
+    "actualA": null,
+    "actualT": null,
+    "error": null,
+    "matchId": 558482
+  },
+  {
     "id": "2026-12-12_FL1_LeHavre_LeMans",
     "date": "2026-12-12",
     "league": "FL1",
