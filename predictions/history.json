@@ -1,5 +1,31 @@
 [
   {
+    "id": "2026-12-21_PL_Chelsea_AstonVilla",
+    "date": "2026-12-21",
+    "league": "PL",
+    "leagueName": "Premier League",
+    "savedAt": "2026-12-21T13:44:48.448482+00:00",
+    "home": "Chelsea",
+    "away": "Aston Villa",
+    "predH": 7.1,
+    "predA": 5.29,
+    "predT": 12.39,
+    "probs": {
+      "6.5": 96.3,
+      "7.5": 92.6,
+      "8.5": 86.9,
+      "9.5": 79.0,
+      "10.5": 69.2,
+      "11.5": 58.2,
+      "12.5": 46.9
+    },
+    "actualH": null,
+    "actualA": null,
+    "actualT": null,
+    "error": null,
+    "matchId": 560701
+  },
+  {
     "id": "2026-12-20_SA_Atalanta_Napoli",
     "date": "2026-12-20",
     "league": "SA",
